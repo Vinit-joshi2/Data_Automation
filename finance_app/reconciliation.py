@@ -14,9 +14,9 @@ from fuzzywuzzy import fuzz
 from .models import BankTransaction, InternalLedgerEntry, NormalizedLedger, ReconciliationResult
 
 
-# ─────────────────────────────────────────────
+
 # AUTO-CATEGORIZATION RULES
-# ─────────────────────────────────────────────
+
 CATEGORY_RULES = {
     'Food': ['swiggy', 'zomato', 'food', 'restaurant', 'dinner', 'lunch', 'breakfast', 'cafe', 'ccd', 'dominos', 'pizza', 'burger'],
     'Transport': ['uber', 'ola', 'petrol', 'fuel', 'metro', 'cab', 'rapido', 'irctc', 'train', 'bus', 'flight'],
